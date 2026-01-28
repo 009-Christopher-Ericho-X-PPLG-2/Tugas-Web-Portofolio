@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: #606060;
+}
+
+nav{
+    display: flex;
+    font-size: 1.3rem;
+    justify-content: space-between;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    background-color: rgba(32, 32, 32,0.85);
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+
+nav a {
+    color: gray;
+}
+
+.title {
+    font-size: 2rem;
+    padding-left: 4.2rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #606060;
+    span {
+        color: #888;
+    }
+}
+
+nav a span {
+    color: darkgray;
+}
+
+nav div{
+    margin-right: 2rem;
+}
+
+nav div a{
+    margin-left: 2rem;
+}
+
+body {
+    background-color: #151515;
+}
+
+section.hero {
+    min-height: 100vh;
+    padding: 2rem;
+    color: #505050;
+    display: flex;
+    font-size: 2rem;
+}
+
+.hero main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.hero main div.awal1{
+    padding-bottom: 0;
+    height: fit-content;
+}
+
+.hero main div {
+    margin: 6rem 5rem ;
+}
+
+.hero main div img {
+    flex: 1 1 35rem;
+    height: 60vh;
+    border-radius: 2rem;
+    border: 1rem solid #202020;
+}
+
+.hero main div h1 {
+    color: #c0c0c0;
+}
+
+.hero main div.awal1 {
+    border: 10px solid #202020;
+    border-radius: 1rem;
+    background-color: #202020;
+}
+
+section {
+    padding-top: 7rem;
+}
+
+.teks {
+    color:#606060;
+    width: 60rem;
+    font-size: larger;
+    text-align: justify;
+}
+
+.teks-tentang {
+    display: flex;
+    justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 7.5rem;
+}
+
+.kotak-teks {
+    background-color: #252525;
+    width: fit-content;
+    height: fit-content;
+    border: 1rem solid #252525;
+    border-radius: 1rem;
+}
+
+.judul-tentang {
+    color: #808080;
+    padding-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+.judul-keinginan {
+    color: #808080;
+    padding-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+.k-teks {
+    color:#606060;
+    width: 60rem;
+    font-size: larger;
+    text-align: justify;
+    span {
+        color: #777;
+    }
+}
+
+.teks-keinginan {
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    flex-direction: column;
+    padding-right: 7.5rem;
+}
+
+.kotak-keinginan {
+    background-color: #252525;
+    width: fit-content;
+    height: fit-content;
+    border: 1rem solid #252525;
+    border-radius: 1rem;
+}
+
+.contact h1 {
+    text-align: center;
+    padding-bottom: 3rem;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+div.card {
+    border: 5px solid #222;
+    border-radius: 1rem;
+    padding: 0 0.75rem;
+    width: 70%;
+    display: flex ;
+    font-size: larger;
+    background-color: #222;
+    justify-content: space-between;
+}
+
+.footer {
+    margin-top: 5rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    background-color: #252525;
+}
+
+.box-footer {
+    display: flex;
+    justify-content: center;
+}
+
+.box-footer p{
+    font-size: large;
+    color: #777;
+}
+
+.footer1 {
+    padding-right: 3rem;
+    border-right: 3px solid #777;
+}
+
+.footer2 {
+    padding-left: 3rem;
+}
